@@ -1,0 +1,271 @@
+[10/25/26 19:54:18] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:19] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:20] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:21] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:22] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'music_artist_discovery' JSON   engine.py:432
+                             parse failed: No valid JSON found in              
+                             LLM response: line 1 column 1 (char               
+                             0)                                                
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:23] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'music_festival_discovery' JSON engine.py:432
+                             parse failed: No valid JSON found in              
+                             LLM response: line 1 column 1 (char               
+                             0)                                                
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:24] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:25] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'theater_shows_discovery' JSON  engine.py:432
+                             parse failed: No valid JSON found in              
+                             LLM response: line 1 column 1 (char               
+                             0)                                                
+[10/25/26 19:54:26] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:27] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:28] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:29] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:30] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:31] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:32] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:33] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:34] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:35] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:36] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:37] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:39] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:40] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[0] single-004     ok    3.84s
+[0] multirole-003  ok    4.56s
+[0] name-002       ERR   4.82s
+[0] offtopic-003   ok    0.76s
+[0] name-012       ok    5.83s
+[0] name-001       ok    3.25s
+[0] name-008       ok    3.42s
+[0] single-005     ok    5.25s
+[0] name-006       ok    7.73s
+[0] offtopic-004   ok    3.94s
+[0] multi-007      ok    4.43s
+[0] name-004       ok    4.77s
+[0] multi-008      ok    2.96s
+[0] name-005       ok    2.85s
+[0] name-010       ok    1.78s
+[0] name-009       ok    6.04s
+[0] name-003       ok    4.79s
+[0] name-007       ok    3.92s
+[0] multirole-002  ok    5.71s
+[0] name-011       ok    5.76s
+
+Wrote runs\smoke-claude-routed-neutral.jsonl

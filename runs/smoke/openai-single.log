@@ -1,0 +1,36 @@
+[10/23/26 19:29:00] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 400 Bad                        
+                             Request"                                          
+                    WARNING  Role 'assistant' LLM call failed:    engine.py:412
+                             openai (gpt-6-luna) failed after                  
+                             retries: Error code: 400 - {'error':              
+                             {'message': "Function tools with                  
+                             reasoning_effort are not supported                
+                             for gpt-6-luna in                                 
+                             /v1/chat/completions. To use                      
+                             function tools, use /v1/responses or              
+                             set reasoning_effort to 'none'.",                 
+                             'type': 'invalid_request_error',                  
+                             'param': 'reasoning_effort', 'code':              
+                             None}}                                            
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 400 Bad                        
+                             Request"                                          
+                    WARNING  Role 'assistant' LLM call failed:    engine.py:412
+                             openai (gpt-6-luna) failed after                  
+                             retries: Error code: 400 - {'error':              
+                             {'message': "Function tools with                  
+                             reasoning_effort are not supported                
+                             for gpt-6-luna in                                 
+                             /v1/chat/completions. To use                      
+                             function tools, use /v1/responses or              
+                             set reasoning_effort to 'none'.",                 
+                             'type': 'invalid_request_error',                  
+                             'param': 'reasoning_effort', 'code':              
+                             None}}                                            
+[0] single-005     ok    1.32s
+[0] single-004     ok    1.39s
+
+Wrote runs\smoke\openai-single.jsonl

@@ -1,0 +1,163 @@
+[10/25/26 19:54:46] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:47] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:49] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'assistant' JSON parse failed:  engine.py:432
+                             No valid JSON found in LLM response:              
+                             line 1 column 1 (char 0)                          
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:50] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:52] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:53] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'assistant' JSON parse failed:  engine.py:432
+                             No valid JSON found in LLM response:              
+                             line 1 column 1 (char 0)                          
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:54] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:55] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Tool 'search_events' failed:         engine.py:379
+                             search_events() got an unexpected                 
+                             keyword argument 'query'                          
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:56] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:57] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:54:58] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'assistant' JSON parse failed:  engine.py:432
+                             No valid JSON found in LLM response:              
+                             line 1 column 1 (char 0)                          
+[10/25/26 19:54:59] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:55:00] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:55:01] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:55:02] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:55:03] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'assistant' JSON parse failed:  engine.py:432
+                             No valid JSON found in LLM response:              
+                             line 1 column 1 (char 0)                          
+[10/25/26 19:55:05] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/25/26 19:55:06] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[0] single-004     ERR   3.42s
+[0] name-012       ok    3.69s
+[0] name-002       ok    3.81s
+[0] offtopic-003   ok    2.79s
+[0] name-006       ERR   3.89s
+[0] multirole-003  ok    8.34s
+[0] single-005     ok    5.03s
+[0] name-008       ok    2.46s
+[0] name-001       ok    3.41s
+[0] offtopic-004   ok    4.09s
+[0] name-004       ERR   2.85s
+[0] multi-007      ok    4.92s
+[0] name-009       ok    4.37s
+[0] multi-008      ok    2.74s
+[0] name-005       ok    3.29s
+[0] name-010       ok    2.19s
+[0] name-003       ERR   3.28s
+[0] name-007       ok    3.29s
+[0] multirole-002  ok    4.63s
+[0] name-011       ok    4.73s
+
+Wrote runs\smoke-claude-single-union-neutral.jsonl

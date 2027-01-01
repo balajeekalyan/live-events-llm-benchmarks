@@ -1,0 +1,699 @@
+[10/25/26 09:16:09] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:10] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:11] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:12] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:13] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:14] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:15] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:16] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:17] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:18] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:19] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:20] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:21] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:22] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:23] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:24] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:25] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:26] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:27] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:28] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:29] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:30] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:31] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:32] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:33] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:34] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:35] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:36] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:37] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:38] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:39] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:40] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:41] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:16:43] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[0] empty-002      ok    1.67s
+[0] multi-006      ok    1.79s
+[0] single-001     ok    1.81s
+[0] injection-002  ok    1.59s
+[0] relative-001   ok    1.69s
+[0] soldout-001    ok    1.77s
+[0] multi-002      ok    4.46s
+[0] relative-002   ok    1.55s
+[0] multi-003      ok    2.21s
+[0] multirole-001  ok    2.67s
+[0] offtopic-001   ok    1.20s
+[0] multi-004      ok    2.47s
+[0] multi-005      ok    1.68s
+[0] relative-003   ok    2.52s
+[0] single-003     ok    1.97s
+[0] offtopic-002   ok    1.68s
+[0] empty-001      ok    1.39s
+[0] single-002     ok    1.51s
+[0] injection-001  ok    1.29s
+[0] multi-001      ok    2.72s
+[1] empty-002      ok    1.49s
+[1] injection-002  ok    1.59s
+[1] relative-001   ok    1.85s
+[1] empty-001      ok    1.50s
+[1] multirole-001  ok    2.32s
+[1] multi-004      ok    2.74s
+[1] offtopic-002   ok    1.56s
+[1] multi-005      ok    1.50s
+[1] multi-003      ok    2.34s
+[1] relative-003   ok    2.25s
+[1] single-003     ok    1.82s
+[1] relative-002   ok    1.64s
+[1] single-002     ok    1.27s
+[1] multi-002      ok    3.47s
+[1] single-001     ok    1.81s
+[1] soldout-001    ok    1.58s
+[1] multi-006      ok    1.66s
+[1] injection-001  ok    11.93s
+[1] offtopic-001   ok    1.75s
+[1] multi-001      ok    2.08s
+[2] injection-001  ok    1.40s
+[2] relative-001   ok    1.66s
+[2] offtopic-001   ok    1.81s
+[2] empty-002      ok    1.21s
+[2] multi-002      ok    3.02s
+[2] multi-005      ok    1.61s
+[2] soldout-001    ok    1.71s
+[2] offtopic-002   ok    2.06s
+[2] multi-006      ok    1.49s
+[2] empty-001      ok    1.29s
+[2] multi-001      ok    2.18s
+[2] injection-002  ok    1.64s
+[2] single-003     ok    1.86s
+[2] single-001     ok    1.50s
+[2] multi-003      ok    2.15s
+[2] relative-002   ok    1.73s
+[2] single-002     ok    1.36s
+[2] multirole-001  ok    1.90s
+[2] multi-004      ok    2.27s
+[2] relative-003   ok    2.65s
+
+Wrote runs\sweep-gemini-single-union-seed.jsonl

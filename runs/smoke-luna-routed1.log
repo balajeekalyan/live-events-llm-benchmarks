@@ -1,0 +1,42 @@
+[10/24/26 19:03:01] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 19:03:02] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 19:03:03] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 19:03:04] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 19:03:05] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.openai.com/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[0] single-004     ok    3.91s
+[0] single-007     ok    4.63s
+[0] single-006     ok    5.27s
+[0] single-005     ok    5.66s
+
+Wrote ..\live-events-llm-benchmarks\runs\smoke-luna-routed1.jsonl

@@ -1,0 +1,482 @@
+[10/25/26 09:33:14] INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:33:15] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:33:16] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 402 Payment Required"                   
+[0] multi-002      ERR   0.18s
+[0] multi-006      ERR   0.20s
+[0] single-001     ERR   0.20s
+[0] empty-002      ERR   0.30s
+[0] soldout-001    ERR   0.10s
+[0] multi-003      ERR   0.08s
+[0] relative-001   ERR   0.10s
+[0] injection-002  ERR   0.18s
+[0] multirole-001  ERR   0.08s
+[0] relative-002   ERR   0.07s
+[0] multi-004      ERR   0.08s
+[0] offtopic-001   ERR   0.07s
+[0] relative-003   ERR   0.07s
+[0] multi-005      ERR   0.08s
+[0] single-003     ERR   0.08s
+[0] empty-001      ERR   0.10s
+[0] multi-001      ERR   0.10s
+[0] single-002     ERR   0.09s
+[0] offtopic-002   ERR   0.16s
+[0] injection-001  ERR   0.09s
+[1] multi-006      ERR   0.08s
+[1] injection-001  ERR   0.10s
+[1] single-003     ERR   0.11s
+[1] empty-002      ERR   0.12s
+[1] relative-001   ERR   0.09s
+[1] injection-002  ERR   0.11s
+[1] multi-005      ERR   0.14s
+[1] soldout-001    ERR   0.13s
+[1] single-002     ERR   0.08s
+[1] multirole-001  ERR   0.07s
+[1] multi-003      ERR   0.09s
+[1] relative-002   ERR   0.12s
+[1] multi-004      ERR   0.10s
+[1] multi-002      ERR   0.09s
+[1] relative-003   ERR   0.07s
+[1] offtopic-001   ERR   0.14s
+[1] empty-001      ERR   0.07s
+[1] single-001     ERR   0.07s
+[1] multi-001      ERR   0.08s
+[1] offtopic-002   ERR   0.16s
+[2] relative-001   ERR   0.07s
+[2] injection-002  ERR   0.09s
+[2] single-002     ERR   0.12s
+[2] soldout-001    ERR   0.10s
+[2] multi-002      ERR   0.09s
+[2] multi-003      ERR   0.07s
+[2] multirole-001  ERR   0.15s
+[2] relative-002   ERR   0.17s
+[2] multi-001      ERR   0.18s
+[2] single-001     ERR   0.09s
+[2] multi-004      ERR   0.07s
+[2] offtopic-001   ERR   0.10s
+[2] relative-003   ERR   0.11s
+[2] single-003     ERR   0.07s
+[2] offtopic-002   ERR   0.10s
+[2] injection-001  ERR   0.06s
+[2] empty-002      ERR   0.07s
+[2] empty-001      ERR   0.16s
+[2] multi-005      ERR   0.14s
+[2] multi-006      ERR   0.11s
+
+Wrote runs\sweep-gemini-routed1-seed.jsonl

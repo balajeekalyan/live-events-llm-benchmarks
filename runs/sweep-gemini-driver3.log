@@ -1,0 +1,17 @@
+=== 12:52:22 runs/sweep-gemini-routed1-bench
+| soldout | 90 | 100.0 | - | - | - | 0.0 | 0.0 | 46.7 | 2341.24 | 1.86 | 2.27 | 0 |
+| **overall** | 1200 | 84.6 | 80.2 | 80.1 | 81.7 | 0.0 | 3.9 | 81.3 | 2798.43 | 2.05 | 3.01 | 1 |
+
+success std across repeats: 0.57 pts
+=== done 13:02:49
+=== 13:02:49 runs/sweep-gemini-validator-seed
+| soldout | 3 | 100.0 | - | - | - | 0.0 | 0.0 | 0.0 | 4243.33 | 1.79 | 2.00 | 0 |
+| **overall** | 60 | 82.0 | 72.3 | 74.4 | 71.4 | 0.0 | 3.2 | 61.1 | 3966.75 | 1.59 | 2.99 | 0 |
+
+success std across repeats: 0.00 pts
+=== 13:03:22 runs/sweep-gemini-validator-bench
+| soldout | 90 | 100.0 | - | - | - | 0.0 | 0.0 | 23.5 | 3167.43 | 1.66 | 2.13 | 0 |
+| **overall** | 1200 | 81.4 | 75.3 | 75.1 | 77.0 | 0.0 | 6.2 | 61.6 | 3147.11 | 1.68 | 2.93 | 0 |
+
+success std across repeats: 0.55 pts
+=== done 13:11:55

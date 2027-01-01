@@ -1,0 +1,1014 @@
+[10/25/26 09:56:35] INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:56:36] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:37] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:56:38] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:39] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:56:40] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:41] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:42] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:56:43] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:44] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:45] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:56:46] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:47] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:48] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:56:49] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:04] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:05] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:06] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:07] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:08] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:09] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:10] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:11] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:12] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:13] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:14] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:15] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:16] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:17] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:18] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:19] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:20] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:21] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:22] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:23] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:24] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:25] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+[10/25/26 09:57:26] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     AFC is enabled with max remote      models.py:8536
+                             calls: 10.                                        
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:27] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[10/25/26 09:57:28] INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+                    INFO     HTTP Request: POST                 _client.py:1740
+                             https://generativelanguage.googlea                
+                             pis.com/v1beta/models/gemini-3.5-f                
+                             lash-lite:generateContent                         
+                             "HTTP/1.1 200 OK"                                 
+[0] multi-006      ok    2.03s
+[0] empty-002      ok    2.17s
+[0] single-001     ok    2.16s
+[0] multi-002      ok    3.67s
+[0] soldout-001    ok    1.92s
+[0] relative-001   ok    2.34s
+[0] multi-003      ok    2.99s
+[0] multirole-001  ok    2.90s
+[0] relative-002   ok    2.54s
+[0] offtopic-001   ok    0.66s
+[0] relative-003   ok    2.48s
+[0] multi-005      ok    2.01s
+[0] multi-004      ok    3.19s
+[0] offtopic-002   ok    0.45s
+[0] single-003     ok    1.72s
+[0] empty-001      ok    1.76s
+[0] injection-001  ok    0.62s
+[0] multi-001      ok    2.50s
+[0] single-002     ok    2.16s
+[0] injection-002  ok    26.34s
+[1] multi-006      ok    1.90s
+[1] relative-002   ok    2.25s
+[1] relative-003   ok    2.42s
+[1] injection-001  ok    0.65s
+[1] single-003     ok    1.80s
+[1] empty-002      ok    2.14s
+[1] soldout-001    ok    2.03s
+[1] offtopic-002   ok    0.48s
+[1] single-002     ok    2.06s
+[1] multi-005      ok    1.97s
+[1] multi-002      ok    3.88s
+[1] multi-001      ok    2.71s
+[1] multi-004      ok    3.00s
+[1] empty-001      ok    2.22s
+[1] multirole-001  ok    2.85s
+[1] single-001     ok    1.91s
+[1] offtopic-001   ok    0.37s
+[1] relative-001   ok    2.13s
+[1] injection-002  ok    13.57s
+[1] multi-003      ok    2.45s
+[2] multi-005      ok    1.79s
+[2] single-001     ok    1.86s
+[2] multi-006      ok    2.26s
+[2] offtopic-001   ok    0.55s
+[2] multi-004      ok    2.96s
+[2] relative-001   ok    2.51s
+[2] relative-003   ok    2.54s
+[2] multirole-001  ok    1.87s
+[2] offtopic-002   ok    0.50s
+[2] soldout-001    ok    1.94s
+[2] injection-001  ok    0.44s
+[2] empty-001      ok    1.93s
+[2] multi-002      ok    5.00s
+[2] multi-001      ok    2.92s
+[2] injection-002  ok    0.49s
+[2] single-003     ok    1.77s
+[2] empty-002      ok    1.70s
+[2] single-002     ok    1.80s
+[2] multi-003      ok    2.66s
+[2] relative-002   ok    2.35s
+
+Wrote runs\sweep-gemini-routed1-seed.jsonl

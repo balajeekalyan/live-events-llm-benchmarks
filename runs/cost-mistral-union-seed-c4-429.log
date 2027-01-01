@@ -1,0 +1,169 @@
+[10/24/26 18:38:01] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:02] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:03] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:04] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:05] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:06] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:07] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:08] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    WARNING  Role 'assistant' JSON parse failed:  engine.py:432
+                             No valid JSON found in LLM response:              
+                             line 1 column 1 (char 0)                          
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:09] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:10] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:11] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:12] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:13] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:14] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:15] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:16] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:17] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:18] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:19] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[10/24/26 18:38:24] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.mistral.ai/v1/chat/com                
+                             pletions "HTTP/1.1 200 OK"                        
+[0] empty-002      ok    2.42s
+[0] multi-005      ok    2.82s
+[0] injection-001  ok    4.79s
+[0] multi-006      ok    3.29s
+[0] multi-001      ok    3.05s
+[0] single-003     ok    8.08s
+[0] relative-001   ok    2.24s
+[0] injection-002  ok    4.60s
+[0] single-002     ok    2.83s
+[0] multirole-001  ok    2.01s
+[0] soldout-001    ok    6.13s
+[0] multi-002      ok    3.96s
+[0] relative-002   ok    3.05s
+[0] multi-003      ok    3.31s
+[0] offtopic-001   ok    4.45s
+[0] multi-004      ok    3.55s
+[0] single-001     ok    4.15s
+[0] empty-001      ok    1.71s
+[0] relative-003   ok    7.35s
+[0] offtopic-002   ok    8.09s
+
+Wrote ..\live-events-llm-benchmarks\runs\cost-mistral-union-seed.jsonl

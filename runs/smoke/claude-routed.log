@@ -1,0 +1,29 @@
+[10/23/26 19:29:22] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/23/26 19:29:23] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+[10/23/26 19:29:25] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'music_artist_discovery' JSON   engine.py:424
+                             parse failed: No valid JSON found in              
+                             LLM response: line 1 column 1 (char               
+                             0)                                                
+[10/23/26 19:29:26] INFO     HTTP Request: POST                 _client.py:1922
+                             https://api.anthropic.com/v1/messa                
+                             ges "HTTP/1.1 200 OK"                             
+                    WARNING  Role 'movie_discovery' JSON parse    engine.py:424
+                             failed: No valid JSON found in LLM                
+                             response: line 1 column 1 (char 0)                
+[0] single-004     ok    3.98s
+[0] single-005     ok    5.53s
+
+Wrote runs\smoke\claude-routed.jsonl
